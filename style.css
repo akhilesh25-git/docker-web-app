@@ -13,3 +13,12 @@ p {
     color: #444;
     font-size: 18px;
 }
+
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+body {
+    background-color: #e0f2fe;
+}
